@@ -1,0 +1,46 @@
+:root {
+    --one-color: #c8ff3d;
+    --second-color: #2d1b69;
+    --third-color: black;
+    --four-color: white;
+}
+
+body {
+    font-family: sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.navbar {
+    background-color: var(--one-color);
+}
+
+form{
+    background-color: var(--second-color);
+}
+
+.icon{
+    color: var(--second-color);
+}
+
+.btn-two {
+    background-color: var(--one-color);
+}
+
+.btn-two:hover {
+    background-color: rgba(200, 255, 61, 0.8);
+    transition: 0.3s;
+    color: black;
+}
+
+table {
+    background-color: var(--second-color);
+}
+
+table th {
+    background-color: var(--one-color);
+}
+
+.spa {
+    background-color: var(--second-color);
+}
